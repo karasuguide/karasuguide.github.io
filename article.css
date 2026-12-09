@@ -1018,6 +1018,12 @@ body {
   border-color: rgba(117, 194, 255, 0.48);
 }
 
+/* Sponsored CTA buttons keep dark text on the light gradient.
+   .article-content a[rel~="sponsored"] would otherwise win on specificity. */
+.article-content .article-end-link[rel~="sponsored"] {
+  color: #03111f;
+}
+
 .article-content a[rel~="sponsored"] {
   color: #8bceff;
 }
