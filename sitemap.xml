@@ -2,7 +2,7 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://karasuguide.com/</loc>
-    <lastmod>2026-12-25</lastmod>
+    <lastmod>2026-12-27</lastmod>
   </url>
   <url>
     <loc>https://karasuguide.com/guides/how-to-choose-email-automation-software.html</loc>
@@ -419,5 +419,9 @@
   <url>
     <loc>https://karasuguide.com/guides/migrating-from-patreon-to-beehiiv-what-creators-should-evaluate-before-switching.html</loc>
     <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://karasuguide.com/guides/migrating-from-medium-to-beehiiv-what-publishers-should-evaluate-before-switching.html</loc>
+    <lastmod>2026-12-27</lastmod>
   </url>
 </urlset>
